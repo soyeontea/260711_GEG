@@ -1,0 +1,22 @@
+# Dependency directories
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Local Node and Git environments (포터블 런타임 제외)
+node-v22.11.0-win-x64/
+mingit/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Log files
+*.log
+npm-debug.log*
+
+# Vercel
+.vercel
