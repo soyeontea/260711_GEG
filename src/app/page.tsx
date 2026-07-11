@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 
 export default function Home() {
   return (
@@ -55,9 +56,9 @@ export default function Home() {
           <a href="#" className="text-sm sm:text-base font-bold text-slate-600 hover:text-pokemon-blue-dark transition-colors">
             포켓몬 소개
           </a>
-          <a href="#" className="text-sm sm:text-base font-bold text-slate-600 hover:text-pokemon-blue-dark transition-colors">
+          <Link href="/dogam" className="text-sm sm:text-base font-bold text-slate-600 hover:text-pokemon-blue-dark transition-colors">
             포켓몬 도감
-          </a>
+          </Link>
           <a href="#" className="px-4 py-1.5 sm:px-5 sm:py-2 text-sm sm:text-base font-extrabold text-pokemon-blue-navy bg-pokemon-yellow hover:bg-pokemon-yellow-dark rounded-full shadow-sm hover:shadow transition-all duration-300">
             모험 시작
           </a>
